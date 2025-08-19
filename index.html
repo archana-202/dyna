@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Confideo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="slider.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- FontAwesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+   <header class="sticky-top z-index-fixed">
+  <nav class="navbar navbar-expand-md navbar-dark container-fluid">
+    <!-- Logo & Brand -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+     
+      <img src="CIS3.png" alt="CIS Logo" height="40"/>
+    </a>
+
+    <!-- Toggler (Hamburger icon) -->
+    <button class="navbar-toggler sticky-top" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse justify-content-end sticky-top" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#courses">Courses</a></li>
+        <!-- Dropdown for Services -->
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle text-white"
+   href="#services"
+   id="servicesDropdown"
+   role="button"
+   data-bs-toggle="dropdown"
+   aria-expanded="false"
+   onclick="document.querySelector('#services').scrollIntoView({behavior: 'smooth'});">
+   Services
+</a>
+      <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+        <li><a class="dropdown-item" href="training.html">Training</a></li>
+        <li><a class="dropdown-item" href="internship.html">Internships</a></li>
+        <li><a class="dropdown-item" href="workshops.html">Workshops</a></li>
+        <li><a class="dropdown-item" href="realtime-projects.html">Real Time Projects</a></li>
+        <li><a class="dropdown-item" href="implementation.html">Implementation</a></li>
+      </ul>
+    </li>
+        <li class="nav-item"><a class="nav-link text-white" href="#clients">Clients</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#blog">Blog</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contact">ContactUs</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+  <!-- Banner Slider -->
+  <section class="slider">
+    <div class="slides">
+
+      <!-- Slide 1 -->
+      <div class="slide">
+        <div class="hero-text">
+          <h2>Hello,</h2>
+          <h1>Trainings</h1>
+          <p>AWS · Azure · GENC · GenAI · Data Engineering · DevOps</p>
+          <a href="courses.html" class="btn-green">Find Courses →</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://www.avanse.com/viewPagesAssets/img/ticket-to-our-dreams2.webp" alt="Student">
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="hero-text">
+          <h2>Welcome,</h2>
+          <h1>Internships</h1>
+          <p>Hands-on projects · Industry mentors · Real-time learning</p>
+          <a href="internships.html" class="btn-green">Join Internship →</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Internship">
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <div class="hero-text">
+          <h2>Explore,</h2>
+          <h1>Courses</h1>
+          <p>Cloud · AI · Data Science · Fullstack · Cybersecurity</p>
+          <a href="courses.html" class="btn-green">Browse Courses →</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Courses">
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="slide">
+        <div class="hero-text">
+          <h2>Build,</h2>
+          <h1>Careers</h1>
+          <p>Guidance · Projects · Certifications · Placement Support</p>
+          <a href="careers.html" class="btn-green">Start Career →</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135810.png" alt="Career">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </section>
+
+  <script src="script.js"></script>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+       <h2 class="fw-bold">Hello,</h2>
+        <h1>Together We Build IT Careers</h1>
+        <p>
+          “At Confideo, we believe upskilling isn’t 
+          about the past or waiting for the future — it’s about 
+          taking action today to shape a better tomorrow.”
+        </p>
+      <a href="courses.html" class="btn-green">Find courses →</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://www.avanse.com/viewPagesAssets/img/ticket-to-our-dreams2.webp" alt="Student">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+ 
+<!-- <section id="about" class="about-section py-5 mt-5">
+  <div class="container-fluid px-4"> 
+    <div class="row align-items-start">
+      
+      
+      <div class="col-12 col-md-4 text-center text-md-start">
+        <img src="CIS3.png" alt="About Image" class="about-image " style="max-width: 100%;" />
+      </div>
+
+      
+      <div class="col-12 col-md-8 mt-4 mt-md-0 ">
+        <h2 class="about-text h2">AboutUs</h2>
+        <p class="about-text">
+          Confideo IT Services is built on the belief that knowledge, dedication, and mentorship can transform lives.
+          At Confideo, we empower individuals with the tools, technologies, and real-world experience needed to excel
+          in the cloud and DevOps space. Our mentors work tirelessly, guiding learners at every step often beyond
+          the classroom to ensure their growth and confidence. Reliability, passion, and sincerity define everything
+          we do, making us not just a training provider, but a trusted partner in your career journey.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+
+  <!-- courses - Section -->
+
+    <section id="courses"  class="Services">
+    <h2 class="title">Our Courses</h2>
+    <h2 class="title">Pick A Course To Get Started</h2>
+    <div class="underline"></div>
+      
+   <div class="cards-container">
+  <div class="card">
+    <img src="https://storage.googleapis.com/infiflexnew.appspot.com/6295656549318656" alt="Studying">
+    <div class="course-content">
+   
+    <h3 class="course-title">GCP</h3>
+    <div class="course-rating">
+      ★★★★★ <span>(5.0 / 3 Ratings)</span>
+    </div>
+          <a href="gcp.html" class="enroll-btn">ENROLL</a>
+  </div>
+  </div>
+
+<div class="card">
+
+    <img src="https://t4.ftcdn.net/jpg/07/56/37/15/360_F_756371574_ywa9y9q2MgN5rqsB2iSDvIMznKfFlrl6.jpg" alt="Course Image">
+
+  <div class="course-content">
+   
+    <h3 class="course-title">DEVOPS</h3>
+    <div class="course-rating">
+      ★★★★★ <span>(5.0 / 3 Ratings)</span>
+    </div>
+          <a href="devops.html" class="enroll-btn">ENROLL</a>
+  </div>
+</div>
+  <div class="card">
+    <img src="https://logos-world.net/wp-content/uploads/2021/08/Amazon-Web-Services-AWS-Emblem.png" alt="Card 3">
+      <div class="course-content">
+   
+    <h3 class="course-title">AWS</h3>
+    <div class="course-rating">
+      ★★★★★ <span>(5.0 / 3 Ratings)</span>
+    </div>
+          <a href="aws.html" class="enroll-btn">ENROLL</a>
+  </div>
+  </div>
+
+  <div class="card">
+    <img src="https://pendulum-it.com/wp-content/uploads/2020/05/Azure-logo-blue.jpg" alt="Card 4">
+     <div class="course-content">
+  
+    <h3 class="course-title">AZURE</h3>
+    <div class="course-rating">
+      ★★★★★ <span>(5.0 / 3 Ratings)</span>
+    </div>
+      <a href="azure.html" class="enroll-btn">ENROLL</a>
+  </div>
+  </div>
+</div>
+<style>
+.enroll-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  background: #007BFF; /* Blue */
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.enroll-btn:hover {
+  background: #0056b3; /* Darker Blue */
+}
+
+.browse-btn-container {
+  margin-top: 20px;
+}
+
+.browse-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #28a745; /* Green */
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.browse-btn:hover {
+  background: #1e7e34; /* Darker Green */
+}
+</style>
+  <div class="browse-btn-container">
+    <a href="courses.html" class="browse-btn">Browse Courses</a>
+  </div>
+</section>
+
+<!-- services-Section -->
+    <section id="services" class="instructors-section">
+  <h2 class="section-title">Our services</h2>
+  <div class="underline"></div>
+  <style>
+.instructor-link {
+  color: inherit;           /* Text color same as surrounding */
+  text-decoration: none;    /* Remove underline */
+  display: block;           /* Make clickable area fill the card */
+}
+</style>
+  <div class="instructors-container">
+
+  <!-- Training Card -->
+  <a href="training.html" class="instructor-link">
+    <div class="instructor-card">
+      <div class="instructor-img">
+        <img src="https://media.istockphoto.com/id/1399565382/photo/young-happy-mixed-race-businessman-standing-with-his-arms-crossed-working-alone-in-an-office.jpg?s=612x612&w=0&k=20&c=buXwOYjA_tjt2O3-kcSKqkTp2lxKWJJ_Ttx2PhYe3VM=" alt="Training">
+      </div>
+      <h3>TRAINING</h3>
+    </div>
+  </a>
+
+  <!-- Internship Card -->
+  <a href="internship.html" class="instructor-link">
+    <div class="instructor-card">
+      <div class="instructor-img">
+        <img src="https://media.istockphoto.com/id/1391718981/photo/portrait-of-a-confident-young-businessman-standing-with-his-arms-crossed-in-an-office.jpg?s=612x612&w=0&k=20&c=eF_0QCtw-Y8Q2c4_xQe6KTkcSPiGCT6qBf6nuavE2Dg=" alt="Internship">
+      </div>
+      <h3>INTERNSHIP</h3>
+    </div>
+  </a>
+
+  <!-- Implementation Card -->
+  <a href="implementation.html" class="instructor-link">
+    <div class="instructor-card">
+      <div class="instructor-img">
+        <img src="https://img.freepik.com/premium-photo/i-call-shots-around-here-shot-handsome-young-businessman-sitting-his-desk-office-with-his-arms-folded_590464-53733.jpg?semt=ais_hybrid&w=740&q=80" alt="Implementation">
+      </div>
+      <h3>IMPLEMENTATION</h3>
+    </div>
+  </a>
+
+</div>
+
+  </div>
+</section>
+
+
+<!-- Get In Touch Section -->
+<section class="get-in-touch">
+  <div class="touch-item">
+    <p>Get In Touch:</p>
+    <h3>info@confideoit.com</h3>
+  </div>
+
+  <div class="touch-or">or</div>
+
+  <div class="touch-item">
+    <p>Call Us Via:</p>
+    <h3>817-988-6658</h3>
+  </div>
+</section>
+
+<section class="legacy-section">
+  <div class="container">
+    <h2 class="section-title">
+      Empowering Futures: 
+    </h2>
+    <div class="legacy-content">
+      <!-- Box 1 -->
+      <div class="legacy-box">
+        <div class="legacy-number">1000+</div>
+        <div class="legacy-text">STUDENTS ENROLLED</div>
+      </div>
+      <div class="legacy-description">
+        <h3>We Believe in Empowering Tech Talent</h3>
+        <p>Our core belief lies in empowering aspiring technologists with the skills and knowledge necessary to succeed in the ever-evolving software industry.</p>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="legacy-box">
+        <div class="legacy-number">100+</div>
+        <div class="legacy-text">CLIENTS</div>
+      </div>
+      <div class="legacy-description">
+        <h3>We Believe in Practical Learning</h3>
+        <p>We believe in providing practical, real-world training that equips our students with the confidence and capability to tackle industry challenges head-on.</p>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="legacy-box">
+        <div class="legacy-number">99.9%</div>
+        <div class="legacy-text">SATISFACTION RATE</div>
+      </div>
+      <div class="legacy-description">
+        <h3>We Believe in Building Careers</h3>
+        <p>We believe in providing comprehensive support, from skill acquisition to placement assistance, to help our students build successful careers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!--counting-->
+
+  <!-- <section class="stats-section">
+  <div class="stats-container">
+    <div class="stat">
+      <h2 class="count" data-target="45200">0</h2>
+      <p>STUDENT ENROLLED</p>
+    </div>
+    <div class="stat">
+      <h2 class="count" data-target="32400">0</h2>
+      <p>CLIENTS</p>
+    </div>
+   
+    <div class="stat">
+      <h2 class="count" data-target="99.9">0</h2>
+      <p>SATISFACTION RATE</p>
+    </div>
+  </div>
+</section>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll(".count");
+    const speed = 200; // lower = faster
+
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute("data-target");
+        const count = +counter.innerText;
+
+        const increment = target / speed;
+
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(updateCount, 20);
+        } else {
+          counter.innerText = target;
+        }
+      };
+
+      updateCount();
+    });
+  });
+</script> -->
+
+  <!-- Instructors Section
+  <section class="instructors" id="instructors">
+    <h2>Meet Our Instructors</h2>
+    <div class="grid">
+      <div class="card">Instructor 1</div>
+      <div class="card">Instructor 2</div>
+      <div class="card">Instructor 3</div>
+    </div>
+  </section> -->
+
+<section id="clients" class="testimonials-section">
+  <h2 class="title">Testimonials</h2>
+  <div class="underline"></div>
+  <!-- CLIENT TESTIMONIALS -->
+  <div class="testimonials-container">
+    <!-- Left Side -->
+    <div class="testimonials-intro">
+      <h2>What Our Clients Say</h2>
+      <div class="underline"></div>
+      <p>Hear from our valued clients who have trusted us for their cloud, training, and digital needs.</p>
+    </div>
+
+    <!-- Right Side: Swiper Slider -->
+    <div class="swiper testimonials-slider">
+      <div class="swiper-wrapper">
+
+        <!-- Ramaiah Naidu -->
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-logo">
+            <!-- Client Logo Placeholder -->
+            <img src="assets/logo-placeholder.png" alt="Client Logo">
+          </div>
+          <p class="testimonial-text">
+            “Confideo supported us with our AWS migration initiative. The team’s deep cloud expertise and seamless execution helped us transition smoothly. Highly satisfied with the results.”
+          </p>
+          <h4>🧑‍💼 Ramaiah Naidu</h4>
+          <span class="role">Co-founder, Srevens IT Staffing</span>
+        </div>
+
+        <!-- Rayudu -->
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-logo">
+            <img src="assets/logo-placeholder.png" alt="Client Logo">
+          </div>
+          <p class="testimonial-text">
+            “Our students received hands-on training in Cloud and DevOps, and many achieved industry-recognized certifications. Confideo made a real difference in our campus upskilling journey.”
+          </p>
+          <h4>🎓 Rayudu</h4>
+          <span class="role">Training & Placement Head, ISTS College of Engineering</span>
+        </div>
+
+        <!-- Mohan Parvatha -->
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-logo">
+            <img src="assets/logo-placeholder.png" alt="Client Logo">
+          </div>
+          <p class="testimonial-text">
+            “Confideo was instrumental in setting up our cloud infrastructure. Their reliable support and technical guidance gave us a strong foundation to build on.”
+          </p>
+          <h4>🚀 Mohan Parvatha</h4>
+          <span class="role">Founder, Pramove</span>
+        </div>
+
+        <!-- Nagesh Ponnam -->
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-logo">
+            <img src="assets/logo-placeholder.png" alt="Client Logo">
+          </div>
+          <p class="testimonial-text">
+            “From building our website to driving digital marketing efforts, Confideo’s creative and technical support has been exceptional. Their team truly understands how to empower digital creators.”
+          </p>
+          <h4>🎬 Nagesh Ponnam</h4>
+          <span class="role">Founder, Jolly Tunes YouTube Channel</span>
+        </div>
+
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+
+  <!-- STUDENT TESTIMONIALS -->
+  <div class="testimonials-container mt-5">
+    <!-- Left Side -->
+    <div class="testimonials-intro">
+      <h2>What Our Students Say</h2>
+      <div class="underline"></div>
+      <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed eiusmod tempor incididunt labore dolore magna aliqua enim minim ve.</p>
+    </div>
+
+    <!-- Right Side: Swiper Slider -->
+    <div class="swiper testimonials-slider">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-profile">
+            <img src="assets/profile1.jpg" alt="Pasham Rahul">
+          </div>
+          <p class="testimonial-text">The course was helpful, able to pack lot of information by instructor.</p>
+          <div class="testimonial-rating">⭐️⭐️⭐️⭐️☆</div>
+          <h4>Pasham Rahul</h4>
+          <span class="role">Student</span>
+        </div>
+
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-profile">
+            <img src="assets/profile2.jpg" alt="Srimanth Smart">
+          </div>
+          <p class="testimonial-text">Santhosh is highly knowledgeable and provided clear explanations...</p>
+          <div class="testimonial-rating">⭐️⭐️⭐️⭐️⭐️</div>
+          <h4>Srimanth Smart</h4>
+          <span class="role">Student</span>
+        </div>
+
+        <div class="swiper-slide testimonial-card">
+          <div class="testimonial-profile">
+            <img src="assets/profile3.jpg" alt="Atchuth Karthik">
+          </div>
+          <p class="testimonial-text">Worth training .... 👍</p>
+          <div class="testimonial-rating">⭐️⭐️⭐️⭐️⭐️</div>
+          <h4>Atchuth Karthik</h4>
+          <span class="role">Student</span>
+        </div>
+
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+</section>
+
+<!-- company-section -->
+
+<section class="company-section">
+    <h2>
+  <span style="color: #d63384; font-weight:800;">
+    Our Trainees are Working in
+  </span>
+  with Leading MNC's
+</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Infosys_logo.svg" alt="Infosys"></div>
+        <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM"></div>
+        <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/HCL_Technologies_logo.svg" alt="HCL"></div>
+        <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"></div>
+        <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Genpact_logo.svg" alt="Genpact"></div>
+        <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Deloitte.svg" alt="Deloitte"></div>
+      </div>
+      <!-- Arrows -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+
+
+<!-- certificate section -->
+<!-- <section class="certificate-section">
+  <div class="certificate-content">
+    <h1>
+      Get Your Quality Skills 
+      <span class="highlight">Certificate</span><br>
+      Through CIS
+    </h1>
+    <div class="underline"></div>
+    <a href="#" class="certificate-btn">Get started now →</a>
+  </div>
+</section> -->
+<section class="certificate-section">
+  <h1 class="certificate-title">
+    Get Your Quality Skills <span class="highlight">Certificate</span><br>
+    Through CIS
+  </h1>
+  <div class="underline"></div>
+
+  <div class="certificate-box">
+    <!-- Certificate Slider -->
+    <div class="certificate-slider">
+      <img src="certificate.png" alt="Certificate 1">
+      <img src="certificate.png" alt="Certificate 2">
+    </div>
+
+    <!-- Button -->
+    <a href="courses.html" class="certificate-btn">Get started now →</a>
+  </div>
+</section>
+
+
+
+<!-- <style>
+    @keyframes waveFloat {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(10px, -8px);
+  }
+  50% {
+    transform: translate(0px, -15px);
+  }
+  75% {
+    transform: translate(-10px, -8px);
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
+
+.certificate-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: waveFloat 5s ease-in-out infinite;
+}
+
+</style> -->
+
+  <!-- Blog Section -->
+  <!-- <section class="blog" id="blog">
+    <h2>Latest Blog Posts</h2>
+    <div class="grid">
+      <div class="card">Blog Post 1</div>
+      <div class="card">Blog Post 2</div>
+      <div class="card">Blog Post 3</div>
+    </div>
+  </section> -->
+<section id="about" class="about-section py-5 mt-5">
+  <div class="container-fluid px-4">
+    <div class="row align-items-center">
+      
+      <!-- Left Image with Animation -->
+      <div class="col-12 col-md-5 text-center text-md-start">
+        <img src="CIS3.png" alt="About Image" class="about-image floating" />
+      </div>
+
+      <!-- Right Content -->
+      <div class="col-12 col-md-7 mt-4 mt-md-0">
+        <h6 class="section-subtitle">ABOUT US</h6>
+        <h2 class="about-title">
+          Learn & Grow Your Skills <br> From <span>Anywhere</span>
+        </h2>
+        <div class="underline"></div>
+        <p class="about-text mt-3">
+          Confideo IT Services is built on the belief that knowledge, dedication, and mentorship can transform lives.
+          At Confideo, we empower individuals with the tools, technologies, and real-world experience needed to excel
+          in the cloud and DevOps space.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <!-- Contact Section -->
+<footer id="contact" class="footer">
+  <div class="footer-container">
+    <!-- Left Section -->
+    <div class="footer-left">
+      <img src="CIS3.png" alt="CIS Logo" class="footer-logo">
+      <p>
+        Bndulgence diminution so discovered mr apartments. Are off under folly death wrote cause her way spite plan upon.
+      </p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=61563414006847"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/confideoit/"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/confideoit"><i class="fab fa-github "></i></a>
+        <a href="https://www.linkedin.com/company/confideo-it-services/posts/?feedView=all"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="footer-right">
+      <div>
+        <h3>About</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <!-- <li><a href="#">News & Blogs</a></li> -->
+          <li><a href="#">Become a Teacher</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Quick Link</h3>
+        <ul>
+          <!-- <li><a href="#">Live Workshop</a></li> -->
+          <li><a href="#">Free Courses</a></li>
+          <li><a href="#">Addmition</a></li>
+          <li><a href="#">Request a Demo</a></li>
+          <li><a href="#">Media Relations</a></li>
+          <li><a href="#">Students</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact Info</h3>
+        <p>📞 817-988-6658</p>
+        <p>📧 info@confideoit.com</p>
+      </div>
+    </div>
+  </div>
+   <div class="footer-bottom">
+    <div class="footer-bottom-left">
+      © Copyright 2025. All Rights Reserved by <a href="https://confideoit.com">Confideo IT Services</a>
+    </div>
+    <div class="footer-bottom-right">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Support</a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<!-- Slider Init Script -->
+<!-- <script>
+  var swiper = new Swiper(".testimonials-slider", {
+    slidesPerView: 2,
+    spaceBetween: 20,
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+      0: {
+        slidesPerView: 1
+      },
+      768: {
+        slidesPerView: 2
+      }
+    }
+  });
+</script> -->
+<script>
+  // Select all testimonial sliders and initialize separately
+  document.querySelectorAll(".testimonials-slider").forEach(slider => {
+    new Swiper(slider, {
+      slidesPerView: 2,
+      spaceBetween: 20,
+      loop: true,
+      autoplay: {
+        delay: 3000, // 3 seconds per slide
+        disableOnInteraction: false // keeps autoplay even after manual swipe
+      },
+      pagination: {
+        el: slider.querySelector(".swiper-pagination"),
+        clickable: true
+      },
+      navigation: {
+        nextEl: slider.querySelector(".swiper-button-next"),
+        prevEl: slider.querySelector(".swiper-button-prev")
+      },
+      breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 }
+      }
+    });
+  });
+</script>
+<!-- company-section-script -->
+<script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 5,
+      spaceBetween: 30,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      loop: true,
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+      },
+      breakpoints: {
+        320: { slidesPerView: 2 },
+        768: { slidesPerView: 3 },
+        1024: { slidesPerView: 5 }
+      }
+    });
+  </script>
+
+  <script>
+// Simple slider logic
+let index = 0;
+const images = document.querySelectorAll('.certificate-slider img');
+
+function showSlide() {
+  images.forEach((img, i) => img.style.display = i === index ? 'block' : 'none');
+  index = (index + 1) % images.length;
+}
+
+showSlide();
+setInterval(showSlide, 2000); // change every 2 sec
+</script>
+  
+
+
+<!-- Bootstrap JS with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
